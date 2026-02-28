@@ -645,7 +645,7 @@ background-color: #31D0AA;
     border-radius: 4px;
     width: 408px;
     min-height: 584px;
-    padding: 24px;
+    padding: 72px 24px 24px;
 
     box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.14), 0 1px 3px 0 rgba(0, 0, 0, 0.12), 0 2px 1px 0 rgba(0, 0, 0, 0.2);
     background: #FCFCFC;
@@ -661,18 +661,25 @@ background-color: #31D0AA;
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: #CCCCCC;
+    background-color: #e7e9fc;
     border: 1px solid rgba(0, 0, 0, 0.1);
-    transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
-    fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .modal-close-btn:hover,
 .modal-close-btn:focus{
     background-color: #404BBF;
-    fill: #ffffff;
 }
 
+.modal-close-icon{
+    fill: #2E2F42;
+    transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.modal-close-btn:hover .modal-close-icon,
+.modal-close-btn:focus .modal-close-icon{
+    fill: #ffffff;
+}
 
 .form-title{
     font-weight: 500;
@@ -682,7 +689,6 @@ background-color: #31D0AA;
     letter-spacing: 0.02em;
     text-align: center;
     color: #2E2F42;
-    margin-top: 48px;
     margin-bottom: 16px;
 }
 
@@ -790,14 +796,14 @@ fill: #4D5AE5;
     margin-bottom: 24px;
     border-radius: 2px;
     border: 1px solid #2E2F4266;
-    transition: border-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
+    transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1),
     border 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .icon-check {
     fill: #F4F4FD;
     opacity: 0;
-    transition: fill 250ms cubic-bezier(0.4, 0, 0.2, 1)
+    transition: opacity 250ms cubic-bezier(0.4, 0, 0.2, 1)
 }
 
 .checkbox:checked+.name-checkbox .icon-check{
